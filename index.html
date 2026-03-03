@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tarjeta de Asignatura</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container" role="main">
+    <!-- Tarjeta / Contenedor principal -->
+    <article class="course-card" aria-labelledby="course-title">
+      <!-- Encabezado visual: imagen o bloque de portada -->
+      <header class="course-card__header" aria-label="Imagen de portada">
+      </header>
+
+      <!-- Contenido principal -->
+      <section class="course-card__body">
+        <h1 id="course-title" class="course-card__title">Programación Web</h1>
+        <p class="course-card__subtitle">Docente: Ing. Aaron Cisneros</p>
+
+        <!-- Indicadores (badges) alineados horizontalmente -->
+        <ul class="course-card__badges" aria-label="Indicadores de la clase">
+          <li class="badge" aria-label="Código de asignatura">ING-402</li>
+          <li class="badge" aria-label="Grupo">Gpo1</li>
+          <li class="badge" aria-label="Aula">Aula E-201</li>
+        </ul>
+      </section>
+
+      <!-- Accion principal -->
+      <footer class="course-card__footer">
+        <a class="btn btn--primary" href="#" role="button">Ingresar al Aula Virtual</a>
+      </footer>
+    </article>
+  </main>
+</body>
+</html>
